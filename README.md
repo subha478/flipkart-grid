@@ -1,4 +1,3 @@
-
 # Flipkart GRiD
 
 Week 1 learning tasks and baseline results for programming and logic.
@@ -16,6 +15,7 @@ Week 1 learning tasks and baseline results for programming and logic.
 - [x] Python fundamentals
 - [x] Conditional statements and loops
 - [x] GitHub repository creation
+- [x] Program execution and output verification
 
 ## Programs
 1. Environment Check
@@ -29,7 +29,8 @@ Week 1 learning tasks and baseline results for programming and logic.
 - Git
 - GitHub
 
+## Supporting Evidence
+Screenshots of the completed Python programs and their outputs are available in the `screenshots-flipkart` folder.
+
 ## Repository Purpose
-This repository contains Week 1 programming practice,
-baseline exercises, and supporting screenshots for
-Flipkart GRiD.
+This repository contains Week 1 programming practice, baseline assessment exercises, Python fundamentals, and supporting screenshots for Flipkart GRiD.
